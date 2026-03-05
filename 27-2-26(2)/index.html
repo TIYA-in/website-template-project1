@@ -1,0 +1,1010 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <meta name="description"
+        content="MotoElite  Premium Bike Showroom. Discover the world's finest motorcycles with cinematic experience, from sport bikes to cruisers." />
+    <title>MotoElite | Premium Bike Showroom</title>
+    <!-- Bodoni MT is a Windows/macOS system font  no CDN import needed -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!--  CURSOR  -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!--  LOADER  -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-logo"><span class="lo-m">M</span><span class="lo-o">O</span><span
+                    class="lo-t">T</span><span class="lo-o2">O</span><span class="lo-dash"></span><span
+                    class="lo-e">E</span><span class="lo-l">L</span><span class="lo-i">I</span><span
+                    class="lo-te">TE</span></div>
+            <p class="loader-sub">Premium Bike Showroom</p>
+            <div class="loader-bar">
+                <div class="loader-fill" id="loaderFill"></div>
+            </div>
+            <span class="loader-pct" id="loaderPct">0%</span>
+        </div>
+    </div>
+
+    <!--  NAV  -->
+    <nav class="nav" id="navbar">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">Moto<span></span>Elite</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="nl active">Home</a></li>
+                <li><a href="#fleet" class="nl">Fleet</a></li>
+                <li><a href="#about" class="nl">About</a></li>
+                <li><a href="#testimonials" class="nl">Reviews</a></li>
+                <li><a href="#contact" class="nl">Contact</a></li>
+            </ul>
+            <a href="#fleet" class="btn btn-primary nav-btn">Explore Fleet</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mob-close" id="mobClose"></button>
+        <ul>
+            <li><a href="#hero" class="mob-link">Home</a></li>
+            <li><a href="#fleet" class="mob-link">Fleet</a></li>
+            <li><a href="#about" class="mob-link">About</a></li>
+            <li><a href="#testimonials" class="mob-link">Reviews</a></li>
+            <li><a href="#contact" class="mob-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- 
+     HERO  CINEMATIC VIDEO BACKGROUND
+ -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <!-- HERO  Local: video/Ride Beyond.mp4 (CDN fallbacks below) -->
+            <video class="hero-vid" id="heroVid" autoplay muted loop playsinline preload="auto">
+                <source src="video/Ride Beyond.mp4" type="video/mp4" />
+                <source
+                    src="https://cdn.mixkit.co/videos/preview/mixkit-man-riding-a-motorcycle-on-the-highway-4426-large.mp4"
+                    type="video/mp4" />
+                <source src="https://cdn.coverr.co/videos/coverr-a-motorcycle-driving-on-a-mountain-road-4042/1080p.mp4"
+                    type="video/mp4" />
+                <source src="https://videos.pexels.com/video-files/3015538/3015538-uhd_2560_1440_24fps.mp4"
+                    type="video/mp4" />
+            </video>
+            <!-- Cinematic horizontal bars (letterbox effect) -->
+            <div class="hero-letterbox-top"></div>
+            <div class="hero-letterbox-bot"></div>
+            <div class="hero-overlay-grad"></div>
+            <div class="hero-grain"></div>
+        </div>
+
+        <!-- Floating particles canvas -->
+        <canvas class="hero-canvas" id="heroCanvas"></canvas>
+
+        <div class="hero-content" id="heroContent">
+            <div class="hero-badge" id="heroBadge">
+                <span class="badge-pulse"></span>
+                Premium Bike Showroom Est. 2025
+            </div>
+
+            <!-- Split text title  each word animates separately -->
+            <h1 class="hero-title" id="heroTitle">
+                <span class="line-wrap"><span class="line-inner tl-1">Ride Beyond</span></span>
+                <span class="line-wrap"><span class="line-inner gradient-text tl-2">Limits</span></span>
+                <span class="line-wrap"><span class="line-inner tl-3"><em>Live the Thrill</em></span></span>
+            </h1>
+
+            <p class="hero-sub" id="heroSub">Owning a premium motorcycle should feel as thrilling as the ride itself.
+                Browse our hand-picked fleet of world-class machines.</p>
+
+            <div class="hero-ctas">
+                <a href="#fleet" class="btn btn-primary btn-glow">Browse Our Fleet</a>
+                <a href="#how-it-works" class="btn btn-glass">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon points="5,3 19,12 5,21" />
+                    </svg>
+                    How It Works
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat"><span class="sn" data-target="250">0</span><sup>+</sup><small>Bikes In Stock</small>
+                </div>
+                <div class="stat-sep"></div>
+                <div class="stat"><span class="sn" data-target="1500">0</span><sup>+</sup><small>Happy Riders</small>
+                </div>
+                <div class="stat-sep"></div>
+                <div class="stat"><span class="sn" data-target="15">0</span><sup>+</sup><small>Years of
+                        Excellence</small></div>
+                <div class="stat-sep"></div>
+                <div class="stat"><span class="sn" data-target="30">0</span><sup>+</sup><small>Top Brands</small></div>
+            </div>
+        </div>
+
+        <div class="scroll-down" id="scrollDown">
+            <div class="sd-mouse">
+                <div class="sd-wheel"></div>
+            </div>
+            <span>Scroll</span>
+        </div>
+
+        <!-- Parallax bike silhouette -->
+        <div class="hero-silhouette" id="heroSilhouette">
+            <svg viewBox="0 0 800 400" fill="none" xmlns="http://www.w3.org/2000/svg" opacity="0.07">
+                <ellipse cx="200" cy="320" rx="90" ry="90" stroke="white" stroke-width="18" />
+                <ellipse cx="600" cy="320" rx="90" ry="90" stroke="white" stroke-width="18" />
+                <path d="M200 240 L280 150 L440 150 L520 240 L600 240" stroke="white" stroke-width="18"
+                    stroke-linecap="round" />
+                <path d="M280 150 L340 80 L420 80 L440 150" stroke="white" stroke-width="14" stroke-linecap="round" />
+            </svg>
+        </div>
+    </section>
+
+    <!--  MARQUEE  -->
+    <div class="marquee-wrap">
+        <div class="marquee-row row-fwd">
+            <div class="marquee-inner">
+                <span>Sport Bikes</span><span class="dot"></span>
+                <span>Adventure Touring</span><span class="dot"></span>
+                <span>Naked Bikes</span><span class="dot"></span>
+                <span>Superbikes</span><span class="dot"></span>
+                <span>Cruisers</span><span class="dot"></span>
+                <span>Electric Bikes</span><span class="dot"></span>
+                <span>Custom Builds</span><span class="dot"></span>
+                <span>Sport Bikes</span><span class="dot"></span>
+                <span>Adventure Touring</span><span class="dot"></span>
+                <span>Naked Bikes</span><span class="dot"></span>
+                <span>Superbikes</span><span class="dot"></span>
+                <span>Cruisers</span><span class="dot"></span>
+                <span>Electric Bikes</span><span class="dot"></span>
+                <span>Custom Builds</span><span class="dot"></span>
+            </div>
+        </div>
+        <div class="marquee-row row-rev">
+            <div class="marquee-inner">
+                <span>Ducati</span><span class="dot"></span>
+                <span>Yamaha</span><span class="dot"></span>
+                <span>BMW Motorrad</span><span class="dot"></span>
+                <span>Kawasaki</span><span class="dot"></span>
+                <span>Harley-Davidson</span><span class="dot"></span>
+                <span>KTM</span><span class="dot"></span>
+                <span>Honda</span><span class="dot"></span>
+                <span>Triumph</span><span class="dot"></span>
+                <span>Suzuki</span><span class="dot"></span>
+                <span>Aprilia</span><span class="dot"></span>
+                <span>Ducati</span><span class="dot"></span>
+                <span>Yamaha</span><span class="dot"></span>
+                <span>BMW Motorrad</span><span class="dot"></span>
+                <span>Kawasaki</span><span class="dot"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 
+     FLEET  12 BIKES
+ -->
+    <section class="fleet" id="fleet">
+        <div class="sc">
+            <div class="sh scroll-reveal">
+                <p class="stag"> Our Collection </p>
+                <h2 class="split-heading">Discover Our Featured <span class="gt">Fleet</span></h2>
+                <p class="sd-text">Hand-picked superbikes, cruisers and adventure machines crafted to deliver power,
+                    prestige, and an unforgettable journey.</p>
+            </div>
+
+            <div class="filter-bar scroll-reveal">
+                <button class="ftab active" data-filter="all">All Bikes</button>
+                <button class="ftab" data-filter="sport">Sport</button>
+                <button class="ftab" data-filter="naked">Naked</button>
+                <button class="ftab" data-filter="cruiser">Cruiser</button>
+                <button class="ftab" data-filter="adventure">Adventure</button>
+                <button class="ftab" data-filter="electric">Electric</button>
+            </div>
+
+            <div class="bikes-grid" id="bikesGrid">
+
+                <!-- 1. Ducati Panigale V4 -->
+                <article class="bcard scroll-reveal" data-cat="sport">
+                    <div class="bcard-img">
+                        <img src="images/Panigale V4 S.jpg" alt="Ducati Panigale V4" loading="lazy" />
+                        <span class="badge badge-new">New</span>
+                        <div class="bcard-spec-overlay"><span>999cc V2 214 HP</span><span>299 km/h</span></div>
+                        <div class="bcard-rpl"></div>
+                    </div>
+                    <div class="bcard-body">
+                        <p class="brand">Ducati</p>
+                        <h3>Panigale V4 S</h3>
+                        <div class="specs-row">
+                            <span> 0100 in 2.8s</span>
+                            <span> 214 HP</span>
+                            <span> 195 kg</span>
+                        </div>
+                        <div class="bcard-foot">
+                            <div class="price">28,00,000<sup>onwards</sup></div>
+                            <a href="bike.html?id=ducati-panigale-v4" class="btn btn-sm btn-primary">View Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 2. Yamaha R1M -->
+                <article class="bcard scroll-reveal" data-cat="sport">
+                    <div class="bcard-img">
+                        <img src="images/YZF-R1M.jpg" alt="Yamaha YZF-R1M" loading="lazy" />
+                        <div class="bcard-spec-overlay"><span>998cc Inline-4 200 HP</span><span>299 km/h</span>
+                        </div>
+                        <div class="bcard-rpl"></div>
+                    </div>
+                    <div class="bcard-body">
+                        <p class="brand">Yamaha</p>
+                        <h3>YZF-R1M</h3>
+                        <div class="specs-row">
+                            <span> 0100 in 2.9s</span>
+                            <span> 200 HP</span>
+                            <span> 202 kg</span>
+                        </div>
+                        <div class="bcard-foot">
+                            <div class="price">22,40,000<sup>onwards</sup></div>
+                            <a href="bike.html?id=yamaha-r1m" class="btn btn-sm btn-primary">View Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3. Kawasaki Ninja ZX-10R -->
+                <article class="bcard scroll-reveal" data-cat="sport">
+                    <div class="bcard-img">
+                        <img src="images/S 1000 RR.jpg" alt="Kawasaki Ninja ZX-10R" loading="lazy" />
+                        <span class="badge badge-hot">Hot</span>
+                        <div class="bcard-spec-overlay"><span>998cc Inline-4 203 HP</span><span>299 km/h</span>
+                        </div>
+                        <div class="bcard-rpl"></div>
+                    </div>
+                    <div class="bcard-body">
+                        <p class="brand">Kawasaki</p>
+                        <h3>Ninja ZX-10R</h3>
+                        <div class="specs-row">
+                            <span> 0100 in 2.9s</span>
+                            <span> 203 HP</span>
+                            <span> 207 kg</span>
+                        </div>
+                        <div class="bcard-foot">
+                            <div class="price">15,99,000<sup>onwards</sup></div>
+                            <a href="bike.html?id=kawasaki-zx10r" class="btn btn-sm btn-primary">View Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 4. BMW S1000RR -->
+                <article class="bcard scroll-reveal" data-cat="sport">
+                    <div class="bcard-img">
+                        <img src="images/S 1000 RR.jpg" alt="BMW S1000RR" loading="lazy" />
+                        <span class="badge badge-new">2025</span>
+                        <div class="bcard-spec-overlay"><span>999cc Inline-4 210 HP</span><span>299 km/h</span>
+                        </div>
+                        <div class="bcard-rpl"></div>
+                    </div>
+                    <div class="bcard-body">
+                        <p class="brand">BMW Motorrad</p>
+                        <h3>S 1000 RR</h3>
+                        <div class="specs-row">
+                            <span> 0100 in 3.1s</span>
+                            <span> 210 HP</span>
+                            <span> 197 kg</span>
+                        </div>
+                        <div class="bcard-foot">
+                            <div class="price">20,95,000<sup>onwards</sup></div>
+                            <a href="bike.html?id=bmw-s1000rr" class="btn btn-sm btn-primary">View Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 5. Aprilia RSV4 -->
+                <article class="bcard scroll-reveal" data-cat="sport">
+                    <div class="bcard-img">
+                        <img src="images/RSV4 Factory.jpg" alt="Aprilia RSV4" loading="lazy"
+                            style="filter:hue-rotate(30deg) saturate(1.3)" />
+                        <div class="bcard-spec-overlay"><span>1099cc V4 217 HP</span><span>299 km/h</span></div>
+                        <div class="bcard-rpl"></div>
+                    </div>
+                    <div class="bcard-body">
+                        <p class="brand">Aprilia</p>
+                        <h3>RSV4 Factory</h3>
+                        <div class="specs-row">
+                            <span> 0100 in 2.8s</span>
+                            <span> 217 HP</span>
+                            <span> 204 kg</span>
+                        </div>
+                        <div class="bcard-foot">
+                            <div class="price">25,73,000<sup>onwards</sup></div>
+                            <a href="bike.html?id=aprilia-rsv4" class="btn btn-sm btn-primary">View Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 6. KTM 1290 Super Duke R -->
+                <article class="bcard scroll-reveal" data-cat="naked">
+                    <div class="bcard-img">
+                        <img src="images/1290 Super Duke R.jpg" alt="KTM 1290 Super Duke" loading="lazy" />
+                        <span class="badge badge-hot">Beast</span>
+                        <div class="bcard-spec-overlay"><span>1301cc V-Twin 180 HP</span><span>290 km/h</span>
+                        </div>
+                        <div class="bcard-rpl"></div>
+                    </div>
+                    <div class="bcard-body">
+                        <p class="brand">KTM</p>
+                        <h3>1290 Super Duke R</h3>
+                        <div class="specs-row">
+                            <span> 0100 in 3.0s</span>
+                            <span> 180 HP</span>
+                            <span> 189 kg</span>
+                        </div>
+                        <div class="bcard-foot">
+                            <div class="price">18,95,000<sup>onwards</sup></div>
+                            <a href="bike.html?id=ktm-super-duke" class="btn btn-sm btn-primary">View Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 7. Triumph Speed Triple 1200 RS -->
+                <article class="bcard scroll-reveal" data-cat="naked">
+                    <div class="bcard-img">
+                        <img src="images/Speed Triple 1200 RS.jpg" alt="Triumph Speed Triple" loading="lazy" />
+                        <div class="bcard-spec-overlay"><span>1160cc Inline-3 180 HP</span><span>280 km/h</span>
+                        </div>
+                        <div class="bcard-rpl"></div>
+                    </div>
+                    <div class="bcard-body">
+                        <p class="brand">Triumph</p>
+                        <h3>Speed Triple 1200 RS</h3>
+                        <div class="specs-row">
+                            <span> 0100 in 3.0s</span>
+                            <span> 180 HP</span>
+                            <span> 198 kg</span>
+                        </div>
+                        <div class="bcard-foot">
+                            <div class="price">16,95,000<sup>onwards</sup></div>
+                            <a href="bike.html?id=triumph-speed-triple" class="btn btn-sm btn-primary">View Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 8. Honda CB1000R Black Edition -->
+                <article class="bcard scroll-reveal" data-cat="naked">
+                    <div class="bcard-img">
+                        <img src="images/CB1000R Black.jpg" alt="Honda CB1000R" loading="lazy" />
+                        <span class="badge badge-new">2025</span>
+                        <div class="bcard-spec-overlay"><span>998cc Inline-4 145 HP</span><span>250 km/h</span>
+                        </div>
+                        <div class="bcard-rpl"></div>
+                    </div>
+                    <div class="bcard-body">
+                        <p class="brand">Honda</p>
+                        <h3>CB1000R Black</h3>
+                        <div class="specs-row">
+                            <span> 0100 in 3.2s</span>
+                            <span> 145 HP</span>
+                            <span> 213 kg</span>
+                        </div>
+                        <div class="bcard-foot">
+                            <div class="price">13,50,000<sup>onwards</sup></div>
+                            <a href="bike.html?id=honda-cb1000r" class="btn btn-sm btn-primary">View Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 9. Harley-Davidson Road King Special -->
+                <article class="bcard scroll-reveal" data-cat="cruiser">
+                    <div class="bcard-img">
+                        <img src="images/Fat Boy 114.jpg" alt="Harley Road King" loading="lazy" />
+                        <span class="badge badge-lim">Limited</span>
+                        <div class="bcard-spec-overlay"><span>1868cc V-Twin 98 HP</span><span>170 km/h</span>
+                        </div>
+                        <div class="bcard-rpl"></div>
+                    </div>
+                    <div class="bcard-body">
+                        <p class="brand">Harley-Davidson</p>
+                        <h3>Fat Boy 114</h3>
+                        <div class="specs-row">
+                            <span> Classic Cruiser</span>
+                            <span> 98 HP</span>
+                            <span> 317 kg</span>
+                        </div>
+                        <div class="bcard-foot">
+                            <div class="price">24,99,000<sup>onwards</sup></div>
+                            <a href="bike.html?id=harley-fat-boy" class="btn btn-sm btn-primary">View Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 10. BMW R 1250 GS Adventure -->
+                <article class="bcard scroll-reveal" data-cat="adventure">
+                    <div class="bcard-img">
+                        <img src="images/R 1250 GS Adventure.jpg" alt="BMW R 1250 GS" loading="lazy" />
+                        <span class="badge badge-new">2025</span>
+                        <div class="bcard-spec-overlay"><span>1254cc Boxer 136 HP</span><span>220 km/h</span>
+                        </div>
+                        <div class="bcard-rpl"></div>
+                    </div>
+                    <div class="bcard-body">
+                        <p class="brand">BMW Motorrad</p>
+                        <h3>R 1250 GS Adventure</h3>
+                        <div class="specs-row">
+                            <span> Adventure Tourer</span>
+                            <span> 136 HP</span>
+                            <span> 268 kg</span>
+                        </div>
+                        <div class="bcard-foot">
+                            <div class="price">20,85,000<sup>onwards</sup></div>
+                            <a href="bike.html?id=bmw-gs-adventure" class="btn btn-sm btn-primary">View Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 11. KTM 890 Adventure R -->
+                <article class="bcard scroll-reveal" data-cat="adventure">
+                    <div class="bcard-img">
+                        <img src="images/890 Adventure R.jpg" alt="KTM 890 Adventure R" loading="lazy" />
+                        <div class="bcard-spec-overlay"><span>889cc Parallel-Twin 105 HP</span><span>210
+                                km/h</span>
+                        </div>
+                        <div class="bcard-rpl"></div>
+                    </div>
+                    <div class="bcard-body">
+                        <p class="brand">KTM</p>
+                        <h3>890 Adventure R</h3>
+                        <div class="specs-row">
+                            <span> Off-Road King</span>
+                            <span> 105 HP</span>
+                            <span> 189 kg</span>
+                        </div>
+                        <div class="bcard-foot">
+                            <div class="price">15,00,000<sup>onwards</sup></div>
+                            <a href="bike.html?id=ktm-890-adventure" class="btn btn-sm btn-primary">View Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 12. Zero Motorcycles SR/F -->
+                <article class="bcard scroll-reveal" data-cat="electric">
+                    <div class="bcard-img">
+                        <img src="images/SRF Premium.jpg" alt="Zero SR/F Electric" loading="lazy"
+                            style="filter:hue-rotate(200deg) saturate(1.4) brightness(0.95)" />
+                        <span class="badge badge-eco"> Electric</span>
+                        <div class="bcard-spec-overlay"><span>110 kW Zero Emissions</span><span>223 km/h</span></div>
+                        <div class="bcard-rpl"></div>
+                    </div>
+                    <div class="bcard-body">
+                        <p class="brand">Zero Motorcycles</p>
+                        <h3>SR/F Premium</h3>
+                        <div class="specs-row">
+                            <span> 0100 in 3.3s</span>
+                            <span> 147 HP</span>
+                            <span> 220 kg</span>
+                        </div>
+                        <div class="bcard-foot">
+                            <div class="price">16,00,000<sup>onwards</sup></div>
+                            <a href="bike.html?id=zero-srf" class="btn btn-sm btn-primary">View Details</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div><!-- /bikes-grid -->
+
+            <div class="fleet-cta scroll-reveal">
+                <a href="#contact" class="btn btn-outline btn-lg">Book a Test Ride for Any Bike</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 
+     VIDEO SHOWCASE  PARALLAX SECTION
+ -->
+    <section class="vid-showcase" id="vidShowcase">
+        <div class="vsh-bg" id="vshBg">
+            <!-- VIDEO SHOWCASE  Local: video/Born for the Road.mp4 (CDN fallbacks below) -->
+            <video autoplay muted loop playsinline preload="auto">
+                <source src="video/Born for the Road.mp4" type="video/mp4" />
+                <source
+                    src="https://cdn.mixkit.co/videos/preview/mixkit-aerial-view-of-a-highway-at-night-with-traffic-4152-large.mp4"
+                    type="video/mp4" />
+                <source src="https://cdn.coverr.co/videos/coverr-motorcycle-night-ride-7716/1080p.mp4"
+                    type="video/mp4" />
+                <source src="https://videos.pexels.com/video-files/3195394/3195394-uhd_2560_1440_25fps.mp4"
+                    type="video/mp4" />
+            </video>
+            <div class="vsh-overlay"></div>
+            <!-- Film-grain texture over the showcase video -->
+            <div class="vsh-grain"></div>
+            <!-- Letterbox bars for cinematic feel -->
+            <div class="vsh-lb-top"></div>
+            <div class="vsh-lb-bot"></div>
+        </div>
+        <div class="vsh-content scroll-reveal">
+            <p class="stag">Feel the Power</p>
+            <h2 class="vsh-title split-heading">Born for the <span class="gt">Road</span><br>Made for the <span
+                    class="gt">Legend</span></h2>
+            <p class="vsh-desc">Every bike in our showroom is a masterpiece engineered for performance, crafted for
+                those who live to ride. Experience what freedom truly feels like.</p>
+            <a href="#fleet" class="btn btn-primary btn-glow">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- 
+     ABOUT / WHY US
+ -->
+    <section class="about" id="about">
+        <div class="sc">
+            <div class="about-grid">
+                <div class="about-left scroll-reveal-left">
+                    <div class="img-stack">
+                        <img class="img-main" src="images/Redefining how you Experience Riding.jpg" alt="Our Showroom"
+                            loading="lazy" />
+                        <img class="img-side" src="images/Redefining how you Experience Riding1.jpg" alt="Expert Team"
+                            loading="lazy" />
+                        <div class="float-badge">
+                            <span class="fb-num">15+</span>
+                            <span class="fb-lbl">Years of<br />Excellence</span>
+                        </div>
+                        <div class="float-badge-2">
+                            <span></span>
+                            <span>#1 Rated Showroom</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-right scroll-reveal-right">
+                    <p class="stag">Why Choose Us</p>
+                    <h2 class="split-heading">Redefining how you <span class="gt">Experience Riding</span></h2>
+                    <p class="about-txt">Elevate your motorcycle journey with MotoElite's unmatched expertise. From
+                        browse to buy every touchpoint is crafted for riders who demand the best.</p>
+                    <div class="benefits">
+                        <div class="ben">
+                            <div class="ben-ic"></div>
+                            <div>
+                                <h4>Elite Performance Fleet</h4>
+                                <p>200+ machines from the world's top manufacturers, meticulously maintained and ready
+                                    to ride.</p>
+                            </div>
+                        </div>
+                        <div class="ben">
+                            <div class="ben-ic"></div>
+                            <div>
+                                <h4>Expert Servicing</h4>
+                                <p>Factory-trained technicians, OEM parts and cutting-edge diagnostics ensure peak
+                                    performance.</p>
+                            </div>
+                        </div>
+                        <div class="ben">
+                            <div class="ben-ic"></div>
+                            <div>
+                                <h4>Flexible Financing</h4>
+                                <p>EMI plans starting from 10% down. Zero-cost EMI available. Decisions in 30 minutes.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="ben">
+                            <div class="ben-ic"></div>
+                            <div>
+                                <h4>2-Year Warranty</h4>
+                                <p>Every bike comes with warranty, 3 free services, and 24/7 roadside assistance
+                                    nationwide.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Learn More About Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  BRANDS MARQUEE  -->
+    <div class="brands-section">
+        <div class="sc">
+            <p class="stag center scroll-reveal"> Our Brand Partners </p>
+            <div class="brands-grid scroll-reveal">
+                <div class="brand-chip">Ducati</div>
+                <div class="brand-chip">Yamaha</div>
+                <div class="brand-chip">Honda</div>
+                <div class="brand-chip">BMW Motorrad</div>
+                <div class="brand-chip">Kawasaki</div>
+                <div class="brand-chip">KTM</div>
+                <div class="brand-chip">Triumph</div>
+                <div class="brand-chip">Aprilia</div>
+                <div class="brand-chip">Harley-Davidson</div>
+                <div class="brand-chip">Suzuki</div>
+                <div class="brand-chip">Zero Motorcycles</div>
+                <div class="brand-chip">Royal Enfield</div>
+            </div>
+        </div>
+    </div>
+
+    <!--  HOW IT WORKS  -->
+    <section class="how" id="how-it-works">
+        <div class="sc">
+            <div class="sh scroll-reveal">
+                <p class="stag">Our Process</p>
+                <h2 class="split-heading">From Dream to <span class="gt">Drive</span></h2>
+                <p class="sd-text">Turning your dream of owning a premium motorcycle into reality has never been this
+                    effortless.</p>
+            </div>
+            <div class="steps">
+                <div class="step scroll-reveal">
+                    <div class="step-n">01</div>
+                    <div class="step-icon"></div>
+                    <h3>Discover</h3>
+                    <p>Explore our curated fleet of world-class motorcycles, each crafted for stunning design and top
+                        performance.</p>
+                </div>
+                <div class="step-arrow"></div>
+                <div class="step scroll-reveal">
+                    <div class="step-n">02</div>
+                    <div class="step-icon"></div>
+                    <h3>Select & Customize</h3>
+                    <p>Choose your dream bike and personalize it with colors, accessories and financing tailored to your
+                        needs.</p>
+                </div>
+                <div class="step-arrow"></div>
+                <div class="step scroll-reveal">
+                    <div class="step-n">03</div>
+                    <div class="step-icon"></div>
+                    <h3>Test Ride</h3>
+                    <p>Feel the power before you commit. Our experts guide you through a premium test ride on curated
+                        routes.</p>
+                </div>
+                <div class="step-arrow"></div>
+                <div class="step scroll-reveal">
+                    <div class="step-n">04</div>
+                    <div class="step-icon"></div>
+                    <h3>Ride Into the Horizon</h3>
+                    <p>Complete paperwork in minutes, receive your bike fully prepped and ride off with confidence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  GALLERY  -->
+    <section class="gallery" id="gallery">
+        <div class="sc">
+            <div class="sh scroll-reveal">
+                <p class="stag">Gallery</p>
+                <h2 class="split-heading">Bikes That <span class="gt">Inspire</span></h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gi tall scroll-reveal-left" data-label="Ducati Panigale">
+                    <img src="images/Ducati Panigale V4.jpg" alt="Ducati Panigale" loading="lazy" />
+                    <div class="gi-overlay"><span>Ducati Panigale V4</span></div>
+                </div>
+                <div class="gi scroll-reveal">
+                    <img src="images/RSV4 Factory.jpg" alt="Aprilia RSV4" loading="lazy" />
+                    <div class="gi-overlay"><span>Aprilia RSV4 Factory</span></div>
+                </div>
+                <div class="gi scroll-reveal">
+                    <img src="images/Fat Boy 114.jpg" alt="Harley" loading="lazy" />
+                    <div class="gi-overlay"><span>Harley Fat Boy</span></div>
+                </div>
+                <div class="gi wide scroll-reveal">
+                    <img src="images/R 1250 GS Adventure.jpg" alt="BMW Adventure" loading="lazy" />
+                    <div class="gi-overlay"><span>BMW GS Adventure</span></div>
+                </div>
+                <div class="gi scroll-reveal-right">
+                    <img src="images/Night Rider.jpg" alt="Night Rider" loading="lazy" />
+                    <div class="gi-overlay"><span>Night Rider</span></div>
+                </div>
+                <div class="gi scroll-reveal-right">
+                    <img src="images/1290 Super Duke R.jpg" alt="KTM Super Duke" loading="lazy" />
+                    <div class="gi-overlay"><span>KTM 1290 Super Duke R</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  SECOND VIDEO SECTION  -->
+    <section class="vid2">
+        <div class="vid2-bg">
+            <video autoplay muted loop playsinline preload="auto">
+                <source src="https://videos.pexels.com/video-files/4062975/4062975-uhd_2560_1440_25fps.mp4"
+                    type="video/mp4" />
+                <source src="https://videos.pexels.com/video-files/4609382/4609382-hd_1920_1080_30fps.mp4"
+                    type="video/mp4" />
+            </video>
+            <div class="vid2-ov"></div>
+        </div>
+        <div class="vid2-content scroll-reveal">
+            <p class="stag">Speed Power Prestige</p>
+            <h2 class="split-heading">The <span class="gt">Ultimate</span> Riding<br />Experience Awaits</h2>
+            <div class="vid2-stats">
+                <div><strong>200+</strong><span>Bikes</span></div>
+                <div><strong>30+</strong><span>Brands</span></div>
+                <div><strong>1500+</strong><span>Riders</span></div>
+                <div><strong>15+</strong><span>Years</span></div>
+            </div>
+            <a href="#fleet" class="btn btn-primary btn-glow">Explore Fleet</a>
+        </div>
+    </section>
+
+    <!--  TESTIMONIALS  -->
+    <section class="testimonials" id="testimonials">
+        <div class="sc">
+            <div class="sh scroll-reveal">
+                <p class="stag">Reviews</p>
+                <h2 class="split-heading">Journeys That Speak <span class="gt">For Themselves</span></h2>
+                <p class="sd-text">Our riders don't just buy bikes they live unforgettable moments.</p>
+            </div>
+            <div class="tsl-wrap">
+                <div class="tsl" id="tslTrack">
+                    <div class="tc">
+                        <div class="stars"></div>
+                        <blockquote>"Buying the Panigale V4 from MotoElite was an absolute dream. Process seamless,
+                            delivery flawless the bike exceeded every expectation."</blockquote>
+                        <div class="rev">
+                            <div class="rav">RK</div>
+                            <div><strong>Rahul Kapoor</strong><span>Sport Enthusiast, Mumbai</span></div>
+                        </div>
+                    </div>
+                    <div class="tc">
+                        <div class="stars"></div>
+                        <blockquote>"The team helped me choose the perfect adventure bike for my Ladakh trip. The BMW GS
+                            was absolutely flawless. Their knowledge is unmatched!"</blockquote>
+                        <div class="rev">
+                            <div class="rav">PS</div>
+                            <div><strong>Priya Sharma</strong><span>Adventure Tourer, Delhi</span></div>
+                        </div>
+                    </div>
+                    <div class="tc">
+                        <div class="stars"></div>
+                        <blockquote>"From test ride to delivery, MotoElite made the entire experience feel premium. The
+                            showroom itself is a work of art. Worth every rupee!"</blockquote>
+                        <div class="rev">
+                            <div class="rav">AV</div>
+                            <div><strong>Arjun Verma</strong><span>Collector, Bangalore</span></div>
+                        </div>
+                    </div>
+                    <div class="tc">
+                        <div class="stars"></div>
+                        <blockquote>"Purchased my Harley here. The customization options and financing plans were
+                            outstanding MotoElite is the only place I'll ever buy a bike from!"</blockquote>
+                        <div class="rev">
+                            <div class="rav">MN</div>
+                            <div><strong>Manish Nair</strong><span>Cruiser Rider, Pune</span></div>
+                        </div>
+                    </div>
+                    <div class="tc">
+                        <div class="stars"></div>
+                        <blockquote>"The KTM Super Duke R is absolutely insane. The MotoElite team helped configure it
+                            perfectly. Best showroom experience in the country, period."</blockquote>
+                        <div class="rev">
+                            <div class="rav">SK</div>
+                            <div><strong>Saurabh Kumar</strong><span>Track Enthusiast, Hyderabad</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tsl-ctrl">
+                    <button id="tPrev" class="tc-btn"></button>
+                    <div id="tDots" class="t-dots"></div>
+                    <button id="tNext" class="tc-btn"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  FAQ  -->
+    <section class="faq-sec" id="faq">
+        <div class="sc">
+            <div class="sh scroll-reveal">
+                <p class="stag">FAQ</p>
+                <h2 class="split-heading">Your Questions <span class="gt">Answered</span></h2>
+            </div>
+            <div class="faq-list scroll-reveal">
+                <div class="faq"><button class="fq" aria-expanded="false"><span>What documents are required to purchase
+                            a bike?</span><span class="fi">+</span></button>
+                    <div class="fa">
+                        <p>You'll need a valid government ID (Aadhaar/Passport), driving licence, recent address proof,
+                            and PAN card. For financing, income proof is also required.</p>
+                    </div>
+                </div>
+                <div class="faq"><button class="fq" aria-expanded="false"><span>Do you offer test rides?</span><span
+                            class="fi">+</span></button>
+                    <div class="fa">
+                        <p>Absolutely! Every bike in our showroom is available for a curated test ride on specially
+                            designed routes to truly feel the machine's capability.</p>
+                    </div>
+                </div>
+                <div class="faq"><button class="fq" aria-expanded="false"><span>What financing options are
+                            available?</span><span class="fi">+</span></button>
+                    <div class="fa">
+                        <p>We partner with leading banks offering EMI from 10% down, up to 5 year tenures. Zero-cost EMI
+                            is available on select models with instant approvals.</p>
+                    </div>
+                </div>
+                <div class="faq"><button class="fq" aria-expanded="false"><span>Do you offer home delivery anywhere in
+                            India?</span><span class="fi">+</span></button>
+                    <div class="fa">
+                        <p>Yes! Premium doorstep delivery across India. Your bike arrives fully prepped, inspected, with
+                            all docs ready to ride from day one.</p>
+                    </div>
+                </div>
+                <div class="faq"><button class="fq" aria-expanded="false"><span>What is your warranty and after-sales
+                            policy?</span><span class="fi">+</span></button>
+                    <div class="fa">
+                        <p>All bikes come with manufacturer warranty plus MotoElite guarantee: free first 3 services,
+                            priority service lane, and 24/7 roadside assistance for 2 years.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  CTA VIDEO BANNER  -->
+    <section class="cta-sec">
+        <div class="cta-vid-bg">
+            <video autoplay muted loop playsinline preload="auto">
+                <source src="https://videos.pexels.com/video-files/3015538/3015538-uhd_2560_1440_24fps.mp4"
+                    type="video/mp4" />
+            </video>
+            <div class="cta-ov"></div>
+        </div>
+        <div class="cta-content scroll-reveal">
+            <p class="stag">Start Your Journey</p>
+            <h2 class="split-heading">Ready to Redefine <span class="gt">Your Ride?</span></h2>
+            <p>Enter a world tailored for you elite bikes, expert guidance, and the thrill of finding your perfect
+                machine.</p>
+            <div class="cta-btns">
+                <a href="#fleet" class="btn btn-primary btn-lg btn-glow">Browse Our Fleet</a>
+                <a href="#contact" class="btn btn-outline btn-lg">Book a Test Ride</a>
+            </div>
+        </div>
+    </section>
+
+    <!--  CONTACT  -->
+    <section class="contact" id="contact">
+        <div class="sc">
+            <div class="contact-grid">
+                <div class="ci scroll-reveal-left">
+                    <p class="stag">Get In Touch</p>
+                    <h2 class="split-heading">Visit Our <span class="gt">Showroom</span></h2>
+                    <p class="ci-txt">Come experience our premium showroom in person. Our experts are here MonSat,
+                        10am7pm to guide you to your perfect machine.</p>
+                    <div class="ci-details">
+                        <div class="ci-row"><span class="ci-ic"></span>
+                            <div><strong>Location</strong>
+                                <p>42 Speed Boulevard, Bandra West,<br />Mumbai, Maharashtra 400050</p>
+                            </div>
+                        </div>
+                        <div class="ci-row"><span class="ci-ic"></span>
+                            <div><strong>Phone</strong>
+                                <p>+91 98200 12345</p>
+                            </div>
+                        </div>
+                        <div class="ci-row"><span class="ci-ic"></span>
+                            <div><strong>Email</strong>
+                                <p>hello@motoelite.in</p>
+                            </div>
+                        </div>
+                        <div class="ci-row"><span class="ci-ic"></span>
+                            <div><strong>Hours</strong>
+                                <p>MonSat: 10am 7pm<br />Sunday: 11am 5pm</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="cf-wrap scroll-reveal-right">
+                    <form class="cf" id="contactForm">
+                        <h3>Book a Test Ride</h3>
+                        <div class="f-row">
+                            <div class="fg"><label>First Name</label><input type="text" placeholder="John" required />
+                            </div>
+                            <div class="fg"><label>Last Name</label><input type="text" placeholder="Doe" required />
+                            </div>
+                        </div>
+                        <div class="fg"><label>Email</label><input type="email" placeholder="john@example.com"
+                                required /></div>
+                        <div class="fg"><label>Phone</label><input type="tel" placeholder="+91 98765 43210" /></div>
+                        <div class="fg"><label>Bike of Interest</label>
+                            <select id="bikeInterest">
+                                <option value="" disabled selected>Select a Bike</option>
+                                <option>Ducati Panigale V4 S</option>
+                                <option>Yamaha YZF-R1M</option>
+                                <option>Kawasaki Ninja ZX-10R</option>
+                                <option>BMW S 1000 RR</option>
+                                <option>Aprilia RSV4 Factory</option>
+                                <option>KTM 1290 Super Duke R</option>
+                                <option>Triumph Speed Triple 1200</option>
+                                <option>Honda CB1000R Black</option>
+                                <option>Harley-Davidson Fat Boy</option>
+                                <option>BMW R 1250 GS Adventure</option>
+                                <option>KTM 890 Adventure R</option>
+                                <option>Zero SR/F Premium</option>
+                                <option>Other / Not Sure Yet</option>
+                            </select>
+                        </div>
+                        <div class="fg"><label>Message (Optional)</label><textarea
+                                placeholder="Tell us about your dream ride..." rows="3"></textarea></div>
+                        <button type="submit" class="btn btn-primary btn-full" id="submitBtn">Book Test Ride
+                        </button>
+                        <div class="f-success" id="fSuccess"> Thank you! We'll contact you within 24 hours.</div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  FOOTER  -->
+    <footer class="footer">
+        <div class="sc">
+            <div class="ft-grid">
+                <div class="ft-brand">
+                    <div class="ft-logo">Moto<span></span>Elite</div>
+                    <p class="ft-tag">Speed lives not in the engine,<br />but in the soul of the rider.</p>
+                    <div class="socials">
+                        <a href="#" aria-label="Instagram" class="soc">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="YouTube" class="soc">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" />
+                                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter" class="soc">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="ft-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#fleet">Our Fleet</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="ft-col">
+                    <h4>Brands</h4>
+                    <ul>
+                        <li><a href="#fleet">Ducati</a></li>
+                        <li><a href="#fleet">Yamaha</a></li>
+                        <li><a href="#fleet">BMW Motorrad</a></li>
+                        <li><a href="#fleet">Harley-Davidson</a></li>
+                        <li><a href="#fleet">Kawasaki</a></li>
+                        <li><a href="#fleet">KTM</a></li>
+                    </ul>
+                </div>
+                <div class="ft-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#contact">Test Rides</a></li>
+                        <li><a href="#contact">Financing</a></li>
+                        <li><a href="#contact">After-Sales Service</a></li>
+                        <li><a href="#contact">Accessories</a></li>
+                        <li><a href="#contact">Roadside Assistance</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="ft-bottom">
+                <p>Copyright 2025 MotoElite All Rights Reserved</p>
+                <div><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="btt" id="btt" aria-label="Back to top"></button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
